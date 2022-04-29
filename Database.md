@@ -1,13 +1,16 @@
 Mysql database
+# Schema
+![inventory_erd](https://user-images.githubusercontent.com/36817080/166000284-fdafad40-19ed-408c-93f6-6c96bf5655bc.png)
+
 # Tables
-## Users
-|        Users     |         |
+## User
+|        User    |         |
 | ------------- | -------------        |
 | email          | string |
 | password           | string |
 
-## Suppliers
-|        Suppliers     |         |
+## Supplier
+|        Supplier    |         |
 | ------------- | -------------        |
 | email          | string |
 | phone           | string |
@@ -16,8 +19,8 @@ Mysql database
 
 
 
-## Products
-|        Products     |         |
+## Product
+|        Product   |         |
 | ------------- | -------------        |
 | name          | string |
 | description           | string |
